@@ -1,144 +1,144 @@
-\documentclass[11pt,a4paper,sans]{moderncv}       
-\moderncvstyle{classic}                          
-\moderncvcolor{blue}                              
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
 \usepackage[dvipsnames,svgnames]{xcolor}
 
 \usepackage[normalem]{ulem}
 \useunder{\uline}{\ul}{}
 \usepackage[scale=0.78]{geometry}
-\usepackage{CJKutf8}
 \usepackage{fontawesome5}
 \usepackage{simpleicons}
 \usepackage{lmodern}
 \usepackage[scaled]{helvet}
 
-\name{Barack}{Obama, Ph.D.}
-\title{\Large{Distinguished Professor in Computer Science and Public Policy, Harvard University}}  
+% ---------- Personal Information ----------
+\name{Duding}{}
+\title{\large{Machine Learning Engineer}}
 
-\born{August 1961}
-\phone[mobile]{+1~202~555~4444} 
-\extrainfo{{\scriptsize\simpleicon{twitter}} @BarackObama}
-\email{barack.obama@harvard.edu}
-\social[linkedin]{barackobama}
-\social[github]{potus44dev}
-\extrainfo{\faGlobe \href{http://obama.ai/}{\;http://obama.ai} \; {\scriptsize\simpleicon{youtube}} \href{https://youtube.com/@ObamaCS}{ObamaCS} \; {\scriptsize\simpleicon{bilibili}} \href{https://space.bilibili.com/44444444}{CS44}}
-
+\phone[mobile]{+86~138~0000~1234}
+\email{duding@email.com}
+\social[github]{duding}
+\social[linkedin]{duding}
+\extrainfo{\faGlobe \href{https://duding.dev}{\;duding.dev}}
 
 \photo[55pt][0.0pt]{./img/avatar.jpg}
-
 
 \begin{document}
 
 \makecvtitle
 
+% ============================================================
+%                           EDUCATION
+% ============================================================
 \section{Education}
-\cventry{2001 - 2004}{Ph.D. in Computational Policy Analysis}{Stanford University}{Stanford}{USA}{Thesis: Large-scale democratic systems modeling: Computational approaches to policy optimization \, \href{https://github.com/potus44dev/computational-policy-optimization}{\faGithub} \href{https://stanford.edu/thesis/obama2004.pdf}{\faFilePdf} \href{https://youtube.com/watch?v=policy-ai-defense}{\scriptsize\simpleicon{youtube}} \href{https://space.bilibili.com/44444444/video/BV1dc411h7Ry}{\scriptsize\simpleicon{bilibili}}
-\begin{itemize}
-    \item Developed novel algorithms for analyzing large-scale social network influence on democratic systems
-    \item Created computational models predicting legislative success based on multi-variable analysis of historical voting patterns
-\end{itemize}
+
+\cventry{2021 -- 2025}
+  {B.Eng. in Information Engineering}
+  {Shanghai University}
+  {Shanghai}
+  {China}
+  {GPA: 3.82/4.00
+  \begin{itemize}
+    \item Relevant Coursework: Data Structures, Operating Systems, Computer Networks, Machine Learning, Deep Learning, NLP, Computer Vision, Distributed Systems
+    \item University Outstanding Graduate (Top 5\%), National Scholarship recipient for three consecutive years
+  \end{itemize}
 }
-\cventry{1988--1991}{J.D. Magna Cum Laude}{Harvard Law School}{Cambridge}{USA}{}
-\cventry{1981--1983}{B.A. in Political Science with Computer Science Minor}{Columbia University}{New York}{USA}{}
 
-
+% ============================================================
+%                        WORK EXPERIENCE
+% ============================================================
 \section{Work Experience}
-\cventry{Since 2017}{Distinguished Professor of Computer Science and Public Policy}{Harvard University}{}{}{
-\begin{itemize}
-    \item Leading research on algorithmic fairness in public policy applications \href{https://github.com/potus44dev/fairness-in-policy}{\faGithub}
-    \item Developing LLM-based systems for predictive analysis of socioeconomic policy impacts \href{https://github.com/potus44dev/llm-policy-predict}{\faGithub} \href{https://youtube.com/watch?v=policy-llm-demo}{\scriptsize\simpleicon{youtube}}
-    \item Supervising 8 Ph.D. candidates in Computational Social Science and AI Ethics
-    \item Principal investigator on \$4.5M NSF grant for "Democratic Systems Modeling in the AI Era" \href{https://github.com/potus44dev/dem-systems-ai}{\faGithub}
-\end{itemize}
+
+\cventry{2024.06 -- 2024.12}
+  {Machine Learning Platform Intern}
+  {ByteDance — Infrastructure Division}
+  {Shanghai}
+  {China}
+  {
+  \begin{itemize}
+    \item Contributed to the internal GPU cluster resource scheduler, reducing elastic training cold-start time from 45s to 12s
+    \item Developed an automatic fault-tolerance and restart mechanism, cutting training recovery time after hardware failures by 60\%
+    \item Maintained Go microservices for the Model Serving platform, handling 1B+ daily requests
+    \item Produced internal toolchain documentation and tech talks; received the team's quarterly Rising Star Award
+  \end{itemize}
 }
 
-\cventry{2009 - 2017}{President}{United States of America}{Washington D.C.}{}{
-\begin{itemize}
-    \item Led digital transformation of government operations through the U.S. Digital Service \href{https://github.com/potus44dev/us-digital-service}{\faGithub} \href{https://youtube.com/watch?v=digital-gov-transformation}{\scriptsize\simpleicon{youtube}}
-    \item Championed open data initiatives resulting in over 200,000 public datasets \href{https://github.com/potus44dev/open-data-initiative}{\faGithub}
-    \item Implemented machine learning systems for healthcare.gov optimization \href{https://github.com/potus44dev/healthcare-ml}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1gh411X7zS}{\scriptsize\simpleicon{bilibili}}
-    \item Established the nation's first Chief Technology Officer position \href{https://youtube.com/watch?v=cto-innovation}{\scriptsize\simpleicon{youtube}}
-\end{itemize}
+\cventry{2023.07 -- 2023.12}
+  {Research Intern}
+  {Microsoft Research Asia (MSRA) — Natural Language Computing Group}
+  {Beijing}
+  {China}
+  {
+  \begin{itemize}
+    \item Explored RLHF-based alignment methods for long-text generation quality; contributed to preference data annotation pipeline
+    \item Designed a contrastive learning-based sentence-level summarization evaluation metric, improving correlation by 0.08 on SummEval
+    \item Assisted in paper writing and submission to ACL 2024 (first-round review scores: 4/5/4)
+    \item Maintained the Chinese fork of \texttt{lm-evaluation-harness}; contributed 12 merged PRs
+  \end{itemize}
 }
 
-\cventry{2005 - 2008}{U.S. Senator and Open Source Advocate \, \href{https://github.com/potus44dev/open-government-initiative}{\faGithub}}{United States Senate}{Illinois}{}{
-\begin{itemize}
-    \item Authored legislation on technology education and digital infrastructure
-    \item Developed open-source tools for constituent engagement and transparency
-    \item Pioneered use of data analytics for policy development
-\end{itemize}
+% ============================================================
+%                           PROJECTS
+% ============================================================
+\section{Projects}
+
+\cventry{2024.09 -- Present}
+  {LLM-Powered Code Review Agent}
+  {Personal Project}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Built an automated code review agent powered by GPT-4 and AST analysis, supporting batch scanning across multiple repositories
+    \item Implemented incremental diff parsing with context-aware prompt templates, reducing false positive rate by 42\%
+    \item Designed a plugin-based rule engine supporting 15+ languages with custom check rules
+    \item Published as a GitHub App on Marketplace (1.2k stars, 300+ monthly active users)
+  \end{itemize}
 }
 
-\section{Publications}
-
-\cvlistitem{Obama, B., Gates, M., et al. "Constitutional Modeling via Deep Learning: Predicting Supreme Court Decisions Through Transformer Architectures," in \textit{Proceedings of the National Academy of Sciences}, 2023 \href{https://github.com/potus44dev/scotus-prediction}{\faGithub} \href{https://youtube.com/watch?v=scotus-ai-demo}{\scriptsize\simpleicon{youtube}}}
-
-\cvlistitem{Obama, B., Harris, K., et al. "Quantum Computing Applications in Public Policy Optimization: A Case Study of Healthcare Resource Allocation," in \textit{Quantum Information Processing}, 2022 \href{https://github.com/potus44dev/quantum-healthcare}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1ac411t7UQ}{\scriptsize\simpleicon{bilibili}}}
-
-\cvlistitem{Obama, B., Buttigieg, P., et al. "Federated Learning for Privacy-Preserving Analysis of Government Data," in \textit{IEEE Conference on Privacy and Security}, 2021 \href{https://github.com/potus44dev/federated-gov}{\faGithub} \href{https://youtube.com/watch?v=privacy-fed-learning}{\scriptsize\simpleicon{youtube}}}
-
-\cvlistitem{Obama, B., Musk, E., et al. "Reinforcement Learning Systems for Climate Policy: Balancing Economic Growth and Environmental Protection," in \textit{Nature Computational Science}, 2020 \href{https://github.com/potus44dev/rl-climate-policy}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1qh411F7zQ}{\scriptsize\simpleicon{bilibili}}}
-
-\cvlistitem{Obama, B., et al. "Graph Neural Networks for Legislative Impact Assessment," in \textit{ACM Conference on AI and Public Policy}, 2019 \href{https://github.com/potus44dev/gnn-legislation}{\faGithub} \href{https://youtube.com/watch?v=gnn-legislation}{\scriptsize\simpleicon{youtube}}}
-
-\cvlistitem{Obama, B., Biden, J., et al. "Democratic Systems as Distributed Computing Problems: A Theoretical Framework," in \textit{Journal of Computational Social Science}, 2018 \href{https://github.com/potus44dev/democratic-computing}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1kh411V7LQ}{\scriptsize\simpleicon{bilibili}}}
-
-\cvlistitem{Obama, B., "Parallel Processing Algorithms for Executive Decision Making," in \textit{AAAI Conference on Artificial Intelligence and Government}, 2016 \href{https://github.com/potus44dev/parallel-exec-decisions}{\faGithub} \href{https://youtube.com/watch?v=exec-decision-ai}{\scriptsize\simpleicon{youtube}}}
-
-\cvlistitem{Obama, B., Clinton, H., "Machine Learning Approaches to International Relations: Predictive Models for Diplomatic Success," in \textit{International Journal of Computational Diplomacy}, 2015 \href{https://github.com/potus44dev/ml-diplomacy}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1ac411N7PQ}{\scriptsize\simpleicon{bilibili}}}
-
-\section{Programming and Development Skills}
-\cvitem{Machine Learning}{TensorFlow, PyTorch, JAX, Scikit-learn, Hugging Face Transformers, LangChain, MLOps, Kubeflow}
-
-\cvitem{Programming}{Python, R, Julia, JavaScript, SQL, Go, Rust}
-
-\cvitem{Data Science}{Pandas, NumPy, Spark, Hadoop, Databricks, Snowflake, BigQuery, D3.js}
-
-\cvitem{Cloud \& DevOps}{AWS, Google Cloud, Azure, Docker, Kubernetes, CI/CD, Terraform}
-
-
-
-\section{Teaching}
-
-\cventry{Since 2018}{Ethics of AI in Governance \; \href{https://github.com/potus44dev/ai-ethics-course}{\faGithub} \href{https://youtube.com/playlist?list=PLxyz-ethics-ai}{\scriptsize\simpleicon{youtube}} \href{https://space.bilibili.com/44444444/channel/collectiondetail?sid=56789}{\scriptsize\simpleicon{bilibili}}}{Harvard University}{}{}{
-\begin{itemize}
-    \item Comprehensive graduate-level course on ethical implications of AI in governmental systems
-\end{itemize}
-}
-\cventry{Since 2019}{Computational Approaches to Public Policy}{Harvard Kennedy School}{}{}{
-\begin{itemize}
-    \item Advanced machine learning techniques for policy analysis and development \href{https://github.com/potus44dev/ml-policy-course}{\faGithub} \href{https://youtube.com/playlist?list=PLxyz-ml-policy}{\scriptsize\simpleicon{youtube}}
-    \item Practical applications of deep learning in social science research \href{https://github.com/potus44dev/dl-social-science}{\faGithub} \href{https://space.bilibili.com/44444444/channel/collectiondetail?sid=67890}{\scriptsize\simpleicon{bilibili}}
-\end{itemize}
+\cventry{2024.01 -- 2024.08}
+  {Distributed Model Inference Platform}
+  {Undergraduate Thesis — Shanghai University}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Designed and implemented a distributed LLM inference system with hybrid tensor parallelism and pipeline parallelism
+    \item Developed a custom KV-Cache sharing strategy, improving GPU utilization by 35\% in multi-tenant scenarios
+    \item Combined preemptive scheduling with dynamic batching to keep P99 latency under 200ms
+    \item Awarded Outstanding Undergraduate Thesis (Top 3\%), related paper submitted to ICML 2025 Workshop
+  \end{itemize}
 }
 
-\cventry{2020}{Distributed Systems for Democracy}{MIT (Guest Professor)}{}{}{
-\begin{itemize}
-    \item Intensive course on building scalable and secure voting systems \href{https://github.com/potus44dev/secure-voting-systems}{\faGithub} \href{https://youtube.com/playlist?list=PLxyz-secure-voting}{\scriptsize\simpleicon{youtube}}
-    \item Blockchain applications in governmental transparency \href{https://github.com/potus44dev/blockchain-gov}{\faGithub} \href{https://space.bilibili.com/44444444/video/BV1dc411G7pQ}{\scriptsize\simpleicon{bilibili}}
-\end{itemize}
+\cventry{2023.03 -- 2023.11}
+  {RAG-Enhanced Legal Document QA System}
+  {Course Project / Team Lead (4 members)}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Built a RAG-based QA system for Chinese legal documents covering 500K+ court rulings
+    \item Designed a hybrid retrieval pipeline (BM25 + Dense Retrieval + Reranker), achieving 91\% Top-5 recall
+    \item Implemented adaptive chunking and citation tracing; user satisfaction scored 4.6/5.0
+    \item Won First Prize at the National Collegiate Computer Design Competition
+  \end{itemize}
 }
 
+% ============================================================
+%                            SKILLS
+% ============================================================
+\section{Skills}
 
-\section{Research Projects}
-\cventry{2022 - Present}{Democratic AI Initiative}{Harvard-MIT Collaboration \; \href{https://github.com/potus44dev/democratic-ai}{\faGithub} \href{https://youtube.com/watch?v=dem-ai-intro}{\scriptsize\simpleicon{youtube}} \href{https://space.bilibili.com/44444444/video/BV1kh411N7MQ}{\scriptsize\simpleicon{bilibili}}}{}{}{
-\begin{itemize}
-    \item Developing AI systems that incorporate democratic values and constitutional principles
-    \item Creating explainable AI models for public sector applications \href{https://github.com/potus44dev/xai-public-sector}{\faGithub}
-\end{itemize}
-}
+\cvitem{Languages}{Python, C/C++, Go, TypeScript, SQL, Rust (elementary)}
+\cvitem{Frameworks \& Tools}{FastAPI, Django, Flask, Node.js, React, PyTorch, Transformers}
+\cvitem{Infrastructure}{Docker, Kubernetes, GitHub Actions, AWS, Linux, Nginx, PostgreSQL, Redis}
+\cvitem{Research}{LLM Fine-tuning (LoRA/QLoRA), RAG, Agent Architectures, Vector Retrieval}
 
-\cventry{2019 - 2022}{Global Policy Simulation Framework}{World Economic Forum Partnership \href{https://github.com/potus44dev/global-policy-sim}{\faGithub} \href{https://youtube.com/watch?v=global-policy-sim}{\scriptsize\simpleicon{youtube}} \href{https://space.bilibili.com/44444444/video/BV1hc411G7Lq}{\scriptsize\simpleicon{bilibili}}}{}{}{
-\begin{itemize}
-    \item Built large-scale simulation environment for testing policy interventions \href{https://github.com/potus44dev/policy-interventions-sim}{\faGithub}
-    \item Developed reinforcement learning agents that optimize for multiple societal outcomes \href{https://github.com/potus44dev/multi-objective-rl}{\faGithub} \href{https://youtube.com/watch?v=rl-society}{\scriptsize\simpleicon{youtube}}
-\end{itemize}
-}
-
+% ============================================================
+%                          LANGUAGES
+% ============================================================
 \section{Languages}
-\cvdoubleitem{English}{Native language}{Indonesian}{Basic proficiency}{}
-\cvdoubleitem{Spanish}{Professional proficiency}{Swahili}{Conversational}{}
+
+\cvdoubleitem{Chinese}{Native}{English}{IELTS 7.5 (Reading 8.5 / Listening 8.0)}
 
 \end{document}
-
-
