@@ -1,0 +1,144 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{classic}
+\moderncvcolor{blue}
+\usepackage[dvipsnames,svgnames]{xcolor}
+
+\usepackage[normalem]{ulem}
+\useunder{\uline}{\ul}{}
+\usepackage[scale=0.78]{geometry}
+\usepackage{fontawesome5}
+\usepackage{simpleicons}
+\usepackage{lmodern}
+\usepackage[scaled]{helvet}
+
+% ---------- Personal Information ----------
+\name{Duding}{}
+\title{\large{Machine Learning Engineer}}
+
+\phone[mobile]{+86~138~0000~1234}
+\email{duding@email.com}
+\social[github]{duding}
+\social[linkedin]{duding}
+\extrainfo{\faGlobe \href{https://duding.dev}{\;duding.dev}}
+
+\photo[55pt][0.0pt]{./img/avatar.jpg}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%                           EDUCATION
+% ============================================================
+\section{Education}
+
+\cventry{2021 -- 2025}
+  {B.Eng. in Information Engineering}
+  {Shanghai University}
+  {Shanghai}
+  {China}
+  {GPA: 3.82/4.00
+  \begin{itemize}
+    \item Relevant Coursework: Data Structures, Operating Systems, Computer Networks, Machine Learning, Deep Learning, NLP, Computer Vision, Distributed Systems
+    \item University Outstanding Graduate (Top 5\%), National Scholarship recipient for three consecutive years
+  \end{itemize}
+}
+
+% ============================================================
+%                        WORK EXPERIENCE
+% ============================================================
+\section{Work Experience}
+
+\cventry{2024.06 -- 2024.12}
+  {Machine Learning Platform Intern}
+  {ByteDance — Infrastructure Division}
+  {Shanghai}
+  {China}
+  {
+  \begin{itemize}
+    \item Contributed to the internal GPU cluster resource scheduler, reducing elastic training cold-start time from 45s to 12s
+    \item Developed an automatic fault-tolerance and restart mechanism, cutting training recovery time after hardware failures by 60\%
+    \item Maintained Go microservices for the Model Serving platform, handling 1B+ daily requests
+    \item Produced internal toolchain documentation and tech talks; received the team's quarterly Rising Star Award
+  \end{itemize}
+}
+
+\cventry{2023.07 -- 2023.12}
+  {Research Intern}
+  {Microsoft Research Asia (MSRA) — Natural Language Computing Group}
+  {Beijing}
+  {China}
+  {
+  \begin{itemize}
+    \item Explored RLHF-based alignment methods for long-text generation quality; contributed to preference data annotation pipeline
+    \item Designed a contrastive learning-based sentence-level summarization evaluation metric, improving correlation by 0.08 on SummEval
+    \item Assisted in paper writing and submission to ACL 2024 (first-round review scores: 4/5/4)
+    \item Maintained the Chinese fork of \texttt{lm-evaluation-harness}; contributed 12 merged PRs
+  \end{itemize}
+}
+
+% ============================================================
+%                           PROJECTS
+% ============================================================
+\section{Projects}
+
+\cventry{2024.09 -- Present}
+  {LLM-Powered Code Review Agent}
+  {Personal Project}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Built an automated code review agent powered by GPT-4 and AST analysis, supporting batch scanning across multiple repositories
+    \item Implemented incremental diff parsing with context-aware prompt templates, reducing false positive rate by 42\%
+    \item Designed a plugin-based rule engine supporting 15+ languages with custom check rules
+    \item Published as a GitHub App on Marketplace (1.2k stars, 300+ monthly active users)
+  \end{itemize}
+}
+
+\cventry{2024.01 -- 2024.08}
+  {Distributed Model Inference Platform}
+  {Undergraduate Thesis — Shanghai University}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Designed and implemented a distributed LLM inference system with hybrid tensor parallelism and pipeline parallelism
+    \item Developed a custom KV-Cache sharing strategy, improving GPU utilization by 35\% in multi-tenant scenarios
+    \item Combined preemptive scheduling with dynamic batching to keep P99 latency under 200ms
+    \item Awarded Outstanding Undergraduate Thesis (Top 3\%), related paper submitted to ICML 2025 Workshop
+  \end{itemize}
+}
+
+\cventry{2023.03 -- 2023.11}
+  {RAG-Enhanced Legal Document QA System}
+  {Course Project / Team Lead (4 members)}
+  {}
+  {}
+  {
+  \begin{itemize}
+    \item Built a RAG-based QA system for Chinese legal documents covering 500K+ court rulings
+    \item Designed a hybrid retrieval pipeline (BM25 + Dense Retrieval + Reranker), achieving 91\% Top-5 recall
+    \item Implemented adaptive chunking and citation tracing; user satisfaction scored 4.6/5.0
+    \item Won First Prize at the National Collegiate Computer Design Competition
+  \end{itemize}
+}
+
+% ============================================================
+%                            SKILLS
+% ============================================================
+\section{Skills}
+
+\cvitem{Languages}{Python, C/C++, Go, TypeScript, SQL, Rust (elementary)}
+\cvitem{Frameworks \& Tools}{FastAPI, Django, Flask, Node.js, React, PyTorch, Transformers}
+\cvitem{Infrastructure}{Docker, Kubernetes, GitHub Actions, AWS, Linux, Nginx, PostgreSQL, Redis}
+\cvitem{Research}{LLM Fine-tuning (LoRA/QLoRA), RAG, Agent Architectures, Vector Retrieval}
+
+% ============================================================
+%                          LANGUAGES
+% ============================================================
+\section{Languages}
+
+\cvdoubleitem{Chinese}{Native}{English}{IELTS 7.5 (Reading 8.5 / Listening 8.0)}
+
+\end{document}
